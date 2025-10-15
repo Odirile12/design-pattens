@@ -1,0 +1,30 @@
+{
+ "details":[{
+  "name": "Odirile",
+  "age": 28,
+  "location": "City of Tshwane, South Africa",
+  "skills": ["Node.js", "React", "Express", "MongoDB", "Blender"],
+  "interests": ["Animation", "Backend Architecture", "AI and Creativity"]
+ },
+{
+  "name": "Odirile",
+  "age": 28,
+  "location": "City of Tshwane, South Africa",
+  "skills": ["Node.js", "React", "Express", "MongoDB", "Blender"],
+  "interests": ["Animation", "Backend Architecture", "AI and Creativity"]
+ },
+{
+  "name": "Odirile",
+  "age": 28,
+  "location": "City of Tshwane, South Africa",
+  "skills": ["Node.js", "React", "Express", "MongoDB", "Blender"],
+  "interests": ["Animation", "Backend Architecture", "AI and Creativity"]
+ },
+{
+  "name": "Odirile",
+  "age": 28,
+  "location": "City of Tshwane, South Africa",
+  "skills": ["Node.js", "React", "Express", "MongoDB", "Blender"],
+  "interests": ["Animation", "Backend Architecture", "AI and Creativity"]
+ }]
+}
